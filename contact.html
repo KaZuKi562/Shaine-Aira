@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Shine Aira Bondoc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="page-loader">
+        <div class="loader-container">
+            <div class="loader"></div>
+            <p class="loader-text">Loading Shine Aira's Portfolio...</p>
+        </div>
+    </div>
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">✨ Shine</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="education.html" class="nav-link">Education</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+                <li><a href="mentors.html" class="nav-link">Mentors</a></li>
+                <li><a href="networking.html" class="nav-link">Networking</a></li>
+                <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Get In Touch</h1>
+            <p class="hero-subtitle">I'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section>
+        <div class="grid grid-2">
+            <!-- CONTACT FORM -->
+            <div>
+                <h2 style="margin-bottom: 2rem;">Send Me a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Your message here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.85rem;">Send Message</button>
+                </form>
+
+                <div id="successMessage" style="display: none; margin-top: 1.5rem; padding: 1rem; background: #d4edda; border: 1px solid #c3e6cb; border-radius: 8px; color: #155724;"></div>
+            </div>
+
+            <!-- CONTACT INFORMATION -->
+            <div>
+                <h2 style="margin-bottom: 2rem;">Contact Information</h2>
+                
+                <div class="card" style="margin-bottom: 1.5rem;">
+                    <div style="display: flex; align-items: flex-start;">
+                        <i class="fas fa-map-marker-alt" style="font-size: 1.5rem; color: var(--dark-pink); margin-right: 1.5rem; margin-top: 0.2rem;"></i>
+                        <div>
+                            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.1rem;">Location</h3>
+                            <p style="margin: 0; color: var(--text-gray);">Dau, Mabalacat<br>Pampanga, Philippines</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-bottom: 1.5rem;">
+                    <div style="display: flex; align-items: flex-start;">
+                        <i class="fas fa-envelope" style="font-size: 1.5rem; color: var(--dark-pink); margin-right: 1.5rem; margin-top: 0.2rem;"></i>
+                        <div>
+                            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.1rem;">Email</h3>
+                            <p style="margin: 0;"><a href="mailto:shine.bondoc@email.com" style="color: var(--dark-pink); text-decoration: none;">shine.bondoc@email.com</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-bottom: 1.5rem;">
+                    <div style="display: flex; align-items: flex-start;">
+                        <i class="fas fa-phone" style="font-size: 1.5rem; color: var(--dark-pink); margin-right: 1.5rem; margin-top: 0.2rem;"></i>
+                        <div>
+                            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.1rem;">Phone</h3>
+                            <p style="margin: 0;"><a href="tel:+63" style="color: var(--dark-pink); text-decoration: none;">Contact via email preferred</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div style="display: flex; align-items: flex-start;">
+                        <i class="fas fa-clock" style="font-size: 1.5rem; color: var(--dark-pink); margin-right: 1.5rem; margin-top: 0.2rem;"></i>
+                        <div>
+                            <h3 style="margin: 0 0 0.5rem 0; font-size: 1.1rem;">Response Time</h3>
+                            <p style="margin: 0; color: var(--text-gray);">I typically respond within 24-48 hours</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SOCIAL MEDIA ========== -->
+    <section style="background: rgba(255, 255, 255, 0.5); padding: 4rem 2rem; text-align: center;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="margin-bottom: 3rem;">Connect With Me On Social Media</h2>
+            <div class="social-links" style="justify-content: center; margin-bottom: 2rem;">
+                <a href="#" class="social-icon" title="Facebook" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon" title="Twitter" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon" title="Instagram" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon" title="LinkedIn" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-icon" title="YouTube" style="width: 60px; height: 60px; font-size: 1.5rem;">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <p style="color: var(--text-gray); font-size: 0.95rem;">Follow me for updates, inspiration, and daily content</p>
+        </div>
+    </section>
+
+    <!-- ========== WHY CONTACT ME ========== -->
+    <section>
+        <div class="section-title">
+            <h2>Why Get In Touch?</h2>
+        </div>
+        <div class="grid grid-3">
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-briefcase" style="font-size: 2.5rem; color: var(--dark-pink); margin-bottom: 1rem;"></i>
+                <h3>Collaboration</h3>
+                <p>Interested in working together on projects, initiatives, or business opportunities.</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-question-circle" style="font-size: 2.5rem; color: var(--dark-pink); margin-bottom: 1rem;"></i>
+                <h3>Inquiries</h3>
+                <p>Have questions about my experience, skills, or services? I'm happy to answer.</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-handshake" style="font-size: 2.5rem; color: var(--dark-pink); margin-bottom: 1rem;"></i>
+                <h3>Networking</h3>
+                <p>Interested in building professional relationships and expanding our network.</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-star" style="font-size: 2.5rem; color: var(--dark-pink); margin-bottom: 1rem;"></i>
+                <h3>Opportunities</h3>
+                <p>Have exciting opportunities or job offers? I'd love to hear about them.</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-comment-dots" style="font-size: 2.5rem; color: var(--dark-pink); margin-bottom: 1rem;"></i>
+                <h3>Feedback</h3>
+                <p>Share your thoughts, feedback, or suggestions about my portfolio and work.</p>
+            </div>
+
+            <div class="card" style="text-align: center;">
+                <i class="fas fa-heart" style="font-size: 2.5rem; color: var(--dark-pink); margin-bottom: 1rem;"></i>
+                <h3>Just Chat</h3>
+                <p>Sometimes it's nice to just connect and have a friendly conversation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section style="background: rgba(255, 255, 255, 0.5); padding: 4rem 2rem;">
+        <div style="max-width: 900px; margin: 0 auto;">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3 style="color: var(--dark-pink); cursor: pointer;">
+                        <i class="fas fa-chevron-right" style="margin-right: 0.5rem;"></i>
+                        How quickly will I hear back from you?
+                    </h3>
+                    <p style="margin-top: 1rem;">I aim to respond to all messages within 24-48 hours. During busy periods, it may take slightly longer, but I'll get back to you as soon as possible.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3 style="color: var(--dark-pink); cursor: pointer;">
+                        <i class="fas fa-chevron-right" style="margin-right: 0.5rem;"></i>
+                        What opportunities are you interested in?
+                    </h3>
+                    <p style="margin-top: 1rem;">I'm interested in opportunities related to office administration, customer service, community service, and professional development roles. I'm also open to collaborations and interesting projects.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3 style="color: var(--dark-pink); cursor: pointer;">
+                        <i class="fas fa-chevron-right" style="margin-right: 0.5rem;"></i>
+                        Can I request a meeting or call?
+                    </h3>
+                    <p style="margin-top: 1rem;">Absolutely! Feel free to mention your preference (meeting, call, video call) in your message, and we can schedule a convenient time.</p>
+                </div>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3 style="color: var(--dark-pink); cursor: pointer;">
+                        <i class="fas fa-chevron-right" style="margin-right: 0.5rem;"></i>
+                        Is my information confidential?
+                    </h3>
+                    <p style="margin-top: 1rem;">Yes, your information is completely confidential. I respect your privacy and will only use the information you provide to respond to your message.</p>
+                </div>
+            </div>
+
+            <div>
+                <div class="card">
+                    <h3 style="color: var(--dark-pink); cursor: pointer;">
+                        <i class="fas fa-chevron-right" style="margin-right: 0.5rem;"></i>
+                        What if I have multiple questions?
+                    </h3>
+                    <p style="margin-top: 1rem;">Feel free to include all your questions in the message. I'll address each one thoroughly in my response. The more details you provide, the better I can help.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== THANK YOU MESSAGE ========== -->
+    <section style="text-align: center; padding: 5rem 2rem;">
+        <div style="max-width: 700px; margin: 0 auto;">
+            <h2 style="color: var(--dark-pink); margin-bottom: 1rem;">Thank You For Your Interest</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">I appreciate you taking the time to explore my portfolio and considering connecting with me. Whether you have a question, opportunity, or just want to say hello, I genuinely look forward to hearing from you.</p>
+            <div style="background: var(--light-pink); padding: 2rem; border-radius: 15px; border-left: 4px solid var(--dark-pink);">
+                <p style="font-style: italic; color: var(--text-gray); font-size: 1rem; margin: 0;">
+                    "Every connection is an opportunity to learn, grow, and create something meaningful together."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Me</h4>
+                <p>I'm Shine Aira Bondoc, a passionate BSOA student dedicated to personal growth and community service.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="about.html">About</a></p>
+                <p><a href="skills.html">Skills</a></p>
+                <p><a href="achievements.html">Achievements</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Me</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shine Aira Bondoc. All rights reserved. | Crafted with <i class="fas fa-heart" style="color: var(--primary-pink);"></i></p>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP BUTTON ========== -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
